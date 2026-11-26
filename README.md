@@ -8,7 +8,7 @@
 ![Last Commit](https://img.shields.io/badge/Last%20Commit-Oct%2017,%202025-red)
 
 >[!WARNING]
->This project has been archived for the sake of its successor [Valolink](https://github.com/BitTim/Valolink)
+>This project has been archived for the sake of its successor [Valolink](https://bee.undefbloom.com/undefbloom/Valolink)
 
 ## Features
 - Easy tracking of gained XP in Valorant
@@ -22,4 +22,4 @@
 - Variety of Accent Colors
 
 ## Installation
-Download either VexTrack_v1.88.zip or VexTrack_v1.88-Setup.exe from [here](https://github.com/BitTim/VexTrack/releases/tag/v1.88) and extract all contents in a folder / run the installer. After opening VexTrack for the first time, a new folder called "VexTrack" will be created in %localappdata%
+Download either VexTrack_v1.88.zip or VexTrack_v1.88-Setup.exe from [here](https://bee.undefbloom.com/undefbloom/VexTrack/releases/tag/v1.88) and extract all contents in a folder / run the installer. After opening VexTrack for the first time, a new folder called "VexTrack" will be created in %localappdata%
